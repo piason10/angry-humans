@@ -1,0 +1,23 @@
+{
+  "frameSize": { "width": 512, "height": 512 },
+  "spriteSheetOrder": "row-major",
+  "animations": {
+    "flagSwing": {
+      "loop": false,
+      "durationMs": 570,
+      "frameDurationsMs": [120, 90, 60, 70, 90, 140],
+      "layers": [
+        { "sheet": "sheets/flag-swing.png", "frames": "frames/flag-swing/", "anchorPixels": { "x": 256, "y": 256 } },
+        { "sheet": "sheets/wind-arc.png", "frames": "frames/wind-arc/", "anchorPixels": { "x": 256, "y": 256 } }
+      ]
+    },
+    "flame": {
+      "loop": true,
+      "durationMs": 480,
+      "frameDurationsMs": [80, 80, 80, 80, 80, 80],
+      "layers": [
+        { "sheet": "sheets/flame.png", "frames": "frames/flame/", "anchorPixels": { "x": 256, "y": 370 } }
+      ]
+    }
+  }
+}

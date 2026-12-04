@@ -1,0 +1,18 @@
+{
+  "frameSize": { "width": 512, "height": 512 },
+  "anchorPixels": { "x": 256, "y": 256 },
+  "spriteSheetOrder": "row-major",
+  "loop": false,
+  "characterSheet": "sheets/character-shout.png",
+  "waveSheet": "sheets/shockwave-360.png",
+  "timeline": [
+    { "characterFrame": 1, "waveFrame": null, "durationMs": 120 },
+    { "characterFrame": 2, "waveFrame": null, "durationMs": 80 },
+    { "characterFrame": 3, "waveFrame": 1, "durationMs": 60 },
+    { "characterFrame": 4, "waveFrame": 2, "durationMs": 70 },
+    { "characterFrame": 4, "waveFrame": 3, "durationMs": 70 },
+    { "characterFrame": 5, "waveFrame": 4, "durationMs": 80 },
+    { "characterFrame": 6, "waveFrame": 5, "durationMs": 90 },
+    { "characterFrame": 6, "waveFrame": 6, "durationMs": 110 }
+  ]
+}
