@@ -1,0 +1,10 @@
+{
+  "units": "pixels",
+  "imageOrigin": "top-left",
+  "frameSize": {"width": 724, "height": 724},
+  "states": {
+    "intact": {"file": "states/intact.png", "anchor": {"x": 371, "y": 703}},
+    "damaged": {"file": "states/damaged.png", "anchor": {"x": 337, "y": 703}},
+    "collapsed": {"file": "states/collapsed.png", "anchor": {"x": 358, "y": 703}}
+  }
+}

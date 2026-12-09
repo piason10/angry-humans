@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>앵그리휴먼</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; width: 100vw; max-width: calc(100vh * 1200 / 675); touch-action: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1200" height="675"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/polygon.js"></script>
+<script src="js/level.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
